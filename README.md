@@ -7,8 +7,8 @@ Estudante de Engenharia de Computação e desenvolvedor em formação. Aqui, com
 <h2 align="left">Linguagens e Tecnologia</h2>
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=c" height="35" width="40" alt="c logo"/>
   <img src="https://skillicons.dev/icons?i=py" height="35" width="40" alt="python logo"/>
   <img src="https://skillicons.dev/icons?i=cpp" height="35" width="40" alt="cplusplus logo"/>
+  <img src="https://skillicons.dev/icons?i=c" height="35" width="40" alt="c logo"/>
   <img src="https://skillicons.dev/icons?i=git" height="35" width="40" alt="git logo"/>
 </div>
