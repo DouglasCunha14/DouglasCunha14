@@ -1,7 +1,7 @@
 <h1 align="center">Olá, sou Douglas Berg!</h1>
 
 <table><tr><td>
-Estudante de Engenharia de Computação e desenvolvedor em formação. Aqui, compartilho cada passo da minha jornada explorando os avanços da tecnologia e minha paixão pela física e matemática.
+Sou estudante de Engenharia da Computação com interesse em programação, desenvolvimento de software e resolução de problemas. Aqui, compartilho cada passo da minha jornada explorando os avanços da tecnologia e minha paixão pela física e matemática.
 </td></tr></table>
 
 <h2 align="left">Linguagens e Tecnologia</h2>
